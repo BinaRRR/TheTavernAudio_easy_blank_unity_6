@@ -97,10 +97,8 @@ MonoBehaviour:
   Path: FMOD Studio/Tavern/Build/Desktop/Master.strings.bank
   Name: Master.strings
   StudioPath: bank:/Master.strings
-  lastModified: 639297380469250945
+  lastModified: 639327467172085100
   FileSizes:
-  - Name: Custom
-    Value: 1264
   - Name: Desktop
     Value: 1264
   Exists: 1
@@ -244,7 +242,7 @@ MonoBehaviour:
   StringsBanks:
   - {fileID: -5091396103168872635}
   cacheVersion: 131861
-  cacheTime: 639297380469250945
+  cacheTime: 639327467172085100
   SerializableEventsDict:
   - key: event:/Ambients/amb_music
     index: 0
@@ -281,7 +279,7 @@ MonoBehaviour:
   Path: FMOD Studio/Tavern/Build/Desktop/Master.bank
   Name: Master
   StudioPath: bank:/Master
-  lastModified: 639297380469235525
+  lastModified: 639327467172085100
   FileSizes:
   - Name: Desktop
     Value: 5612960
